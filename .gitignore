@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+/Images/
+/public/images/*-art.webp
+.vercel/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
